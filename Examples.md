@@ -1,4 +1,4 @@
-# AWS ECR Example ‐ Existing Secret
+# AWS ECR Example (Existing Secret)
 1. Create a secret that contains the registry `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`
 ```
 apiVersion: v1
@@ -31,7 +31,7 @@ spec:
   - name: registry-auth-credentials
 ```
 
-# AWS ECR Example ‐ Static Credentials
+# AWS ECR Example (Static Credentials)
 
 1. Make use of k8s-registry-auth chart to create a secret that is going to be used from our resources
 ```
@@ -54,7 +54,7 @@ spec:
   - name: registry-auth-credentials
 ```
 
-# Docker Example ‐ Existing Secret
+# Docker Example (Existing Secret)
 
 1. Create a secret that contains the registry `Username` and `Password`
 ```
@@ -88,7 +88,7 @@ spec:
   - name: registry-auth-credentials
 ```
 
-# Docker Example ‐ Static Credentials
+# Docker Example (Static Credentials)
 
 1. Make use of k8s-registry-auth chart to create a secret that is going to be used from our resources
 ```
