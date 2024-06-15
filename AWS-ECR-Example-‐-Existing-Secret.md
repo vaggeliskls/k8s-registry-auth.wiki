@@ -16,7 +16,7 @@ helm upgrade --install k8s-registry-auth oci://registry-1.docker.io/vaggeliskls/
 ```
 That helm chart will create by default a secret called `registry-auth-credentials`. That secret will be updated every 8 hours.
 
-3. Deploy your resources using the previusly created secret. That secret will make the image that the pod uses to be authenticated.
+3. Deploy your resources using the previously created secret. That secret will make the image that the pod uses to be authenticated.
 Pod example:
 ```
 apiVersion: v1
