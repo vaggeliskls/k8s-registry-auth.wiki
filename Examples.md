@@ -1,11 +1,3 @@
-
-- [AWS ECR Example ‐ Existing Secret](https://github.com/vaggeliskls/k8s-registry-auth/wiki/AWS-ECR-Example-%E2%80%90-Existing-Secret)
-- [AWS ECR Example ‐ Static Credentials](https://github.com/vaggeliskls/k8s-registry-auth/wiki/AWS-ECR-Example-%E2%80%90-Static-Credentials)
-- [Docker Example ‐ Existing Secret](https://github.com/vaggeliskls/k8s-registry-auth/wiki/Docker-Example-%E2%80%90-Existing-Secret)
-- [Docker Example ‐ Static Credentials](https://github.com/vaggeliskls/k8s-registry-auth/wiki/Docker-Example-%E2%80%90-Static-Credentials)
-
-
-
 # AWS ECR Example ‐ Existing Secret
 1. Create a secret that contains the registry `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`
 ```
@@ -38,3 +30,9 @@ spec:
   imagePullSecrets:
   - name: registry-auth-credentials
 ```
+
+# AWS ECR Example ‐ Static Credentials
+
+# Docker Example ‐ Existing Secret
+
+# Docker Example ‐ Static Credentials
